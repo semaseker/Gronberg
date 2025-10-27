@@ -1,0 +1,106 @@
+:root {
+    --dark: #101010;
+    --orange: #DB574D;
+    --grey: #10101099;
+    --white: #FFFFFF;
+}
+
+.about-hero-section {
+    margin-top: 127px;
+}
+
+.about-hero-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+#aboutImage {
+    opacity: 0;
+    transform: translateX(-200px);
+}
+
+#aboutArtistName {
+    opacity: 0;
+}
+
+.about-artist-name p {
+    font-size: 60px;
+    text-transform: uppercase;
+   
+
+    position: relative;
+    left: 70px;
+}
+
+.about-artist-name h1 {
+    color: var(--orange);
+    font-size: 200px;
+    font-weight: 300;
+    font-family: 'ClashDisplay-Light';
+
+    text-align: center;
+    line-height: 0.9;
+
+    position: relative;
+    left: -200px;
+}
+
+/* About content section */
+.about-content-section {
+    display: flex;
+}
+.about-content-wrapper {
+    max-width: 1147px;
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 128px;
+}
+
+.about-content-wrapper h3 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: 'ClashDisplay-Extralight';
+}
+
+.about-content-wrapper .about {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 128px;
+}
+
+.about-content-wrapper .about p {
+    width: 743px;
+    margin-left: 104px;
+}
+
+.experiences, .recognations {
+    display: flex;
+    justify-content: space-between;
+}
+
+.details {
+    display: flex;
+    width: 600px;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+    padding: 20px 0;
+    border-bottom: 2px solid #a3a3a3;
+}
+
+.date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    text-transform: uppercase;
+}
+
+.title h4 {
+    text-transform: uppercase;
+}
+
+.recognations {
+    margin-top: 128px;
+}

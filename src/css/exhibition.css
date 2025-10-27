@@ -1,0 +1,129 @@
+:root {
+    --dark: #101010;
+    --orange: #DB574D;
+    --grey: #10101099;
+    --white: #FFFFFF;
+}
+
+/* Header  */
+
+.back-to-exhibition a{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* Single exhibition */
+
+.single-exhibition-hero {
+    margin-top: 129px;
+}
+
+.single-exhibition-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.single-exhibition-hero p {
+    text-align: center;
+    margin-bottom: 16px;
+    text-transform: capitalize;
+}
+
+.single-exhibition-hero h1 {
+    color: var(--orange);
+    text-align: center;
+    font-size: 200px;
+    text-transform: capitalize;
+    font-family: 'ClashDisplay-Extralight';
+    line-height: 1;
+}
+
+.single-exhibition-wrapper .hero-img {
+    width: 800px;
+    height: 975px;
+
+    position: relative;
+    top: -100px;
+    z-index: -1;
+}
+
+/* Single exhibition content */
+
+.single-exhibition-content {
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.single-exh-wrapper {
+    display: flex;
+    width: 1000px;
+    gap: 184px;
+
+}
+
+.cta-work-with-me {
+    justify-content: space-between;
+    gap: 0;
+}
+
+.content-details h3 {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-family: 'ClashDisplay-Extralight';
+
+    margin-bottom: 20px;
+}
+
+.information {
+    margin-top: 50px;
+    height: 364px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.information  div {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 20px 0px;
+    border-bottom: 1px solid #a3a3a3;;
+}
+
+.information span, .information div {
+   text-align: right;
+}
+
+.information h4 {
+    text-transform: capitalize;
+    color: var(--orange);
+    font-size: 24px;
+    font-family: 'ClashDisplay-Extralight';
+}
+
+.location  div {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    border-bottom: none;
+}
+
+.location  div span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--orange);
+}
+
+.location div p {
+    margin-bottom: 5px;
+}
+
+.location div span svg {
+    margin: 0;
+}

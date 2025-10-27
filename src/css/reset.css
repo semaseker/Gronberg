@@ -1,0 +1,26 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #101010;
+}
+
+
+li {
+    list-style: none;
+}
+
+body {
+    font-family: 'ClashDisplay-Regular';
+}
+
+:root {
+    --dark: #101010;
+    --orange: #DB574D;
+    --grey: #10101099;
+    --white: #FFFFFF;
+}

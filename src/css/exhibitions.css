@@ -1,0 +1,77 @@
+:root {
+    --dark: #101010;
+    --orange: #DB574D;
+    --grey: #10101099;
+    --white: #FFFFFF;
+}
+
+.exhibition-wrap {
+    overflow: hidden;
+}
+
+
+/* Hero section */
+
+.exhibition-hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 127px;
+}
+
+#exhibitionHeader {
+    opacity: 0;
+    transform: translateX(-500px);
+}
+
+.exhibition-hero-content h1 {
+    color: var(--orange);
+    text-transform: capitalize;
+    font-size: 200px;
+    font-family: 'ClashDisplay-Extralight';
+}
+
+.slide-down {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 93px;
+}
+
+.down-arrow,#dateCheck {
+    opacity: 0;
+}
+
+/* Exhibitions section */
+
+.exhibitions-section {
+    margin-top: 192px;
+}
+
+.exhibition-title-wrap {
+    font-size: 50px;
+    text-transform: uppercase;
+    font-family: 'ClashDisplay-Extralight';
+
+    border-top: 1px solid #a3a3a3;
+    padding-top: 70px;
+}
+
+.exhibition-title-wrap span {
+    color: var(--orange);
+}
+
+.past-exhibition-section {
+    margin-top: 100px;
+}
+
+.current-exhibition-section .exhibition-title-wrap {
+    border-top: none;
+}
+
+.single-exhibition .main-info .image {
+    margin-right: 25px;
+}
