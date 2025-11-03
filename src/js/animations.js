@@ -180,57 +180,24 @@ function singleServiceAnimation() {
 // Works section Animation
 // =========================
 
-// !OLD CODE
-// function singleWorkImgAnimation() {
-//     gsap.utils.toArray('.single-work-up-img-container').forEach((upContainer) => {
-//         let upImage = upContainer.querySelectorAll('.single-work-up-img')
-
-//         // timeline
-//         const tl = gsap.timeline({
-//             scrollTrigger: {
-//                 trigger: upImage,
-//                 start: 'top 50%',
-//                 markers: true
-//             }
-//         });
-
-//         gsap.set(upImage, { x: '-100%', opacity:0});
-//         tl.to(upImage, { opacity: 1, x:0, duration: 0.5, ease: 'power2.out', delay: 0.2 })
-//     })
-
-//     gsap.utils.toArray('.single-work-down-img-container').forEach((downContainer) => {
-//         let downImage = downContainer.querySelectorAll('.single-work-down-img')
-
-//         const tl = gsap.timeline({
-//             scrollTrigger: {
-//                 trigger: downImage,
-//                 start: 'top 50%',
-//                 markers: true
-//             }
-//         });
-
-//         gsap.set(downImage, { x: '500%', opacity:0});
-//         tl.to(downImage, { opacity: 1, x:0, duration: 0.5, ease: 'power2.out', delay: 0.3 })
-//     }) 
-// } 
-
 function singleWorkImgAnimation() {
 
     const animations = [
-        { selector: '.single-work-up-img-container', imgClass: '.single-work-up-img', fromX: '-100%'},
-        { selector: '.single-work-down-img-container', imgClass: '.single-work-down-img', fromX: '100%'},
-    ];  // selector: Defines which HTML elements the animation targets (like a CSS class or ID).
+        { selector: '.single-work-up-img-container', imgClass: '.single-work-up-img', fromX: '-100%' },
+        { selector: '.single-work-down-img-container', imgClass: '.single-work-down-img', fromX: '100%' },
+        { selector: '.single-work .work-title', fromX: '-50%' }, 
+        { selector: '.single-work .works-location', fromX: '50%' },
+    ];
 
-    animations.forEach(({ selector, imgClass, fromX, delay }) => {
+    animations.forEach(({ selector, imgClass, fromX }) => {
         gsap.utils.toArray(selector).forEach((container) => {
-            const images = container.querySelectorAll(imgClass);
+            const elements = imgClass ? container.querySelectorAll(imgClass) : [container];
 
-            gsap.from(images, {
+            gsap.from(elements, {
                 x: fromX,
                 opacity: 0,
                 duration: 1,
                 ease: 'power2.out',
-                delay,
                 stagger: 0.1, //  When there are multiple images, they will animate in one after another.
                 scrollTrigger: {
                     trigger: container,
@@ -240,6 +207,12 @@ function singleWorkImgAnimation() {
         });
     });
 }
+
+// const elements = imgClass ? container.querySelectorAll(imgClass) : [container]; 
+
+// If imgClass is defined, select all matching child elements inside container; otherwise,
+// use the container itself as a single-element array.
+
 
 
 // =========================

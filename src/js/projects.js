@@ -16,15 +16,57 @@ function projectsImageAnimation() {
     const firstColumnImages = gsap.utils.toArray('.first-column-project-img');
     const secondColumnImages = gsap.utils.toArray('.second-column-project-img');
 
-    [firstColumnImages, secondColumnImages].forEach((images, index) => {
+    const firstColumnTitles = gsap.utils.toArray('.first-column .project-title');
+    const secondColumnTitles = gsap.utils.toArray('.second-column .project-title');
+
+    const firstColumnLocations = gsap.utils.toArray('.first-column .project-location');
+    const secondColumnLocations = gsap.utils.toArray('.second-column .project-location');
+
+    const columns = [
+        { images: firstColumnImages, titles: firstColumnTitles, locations: firstColumnLocations, fromX: '-100%' },
+        { images: secondColumnImages, titles: secondColumnTitles, locations: secondColumnLocations, fromX: '100%' }
+    ];
+
+    columns.forEach(({ images, titles, locations, fromX }) => {
+        // Images animation
         images.forEach((img) => {
             gsap.from(img, {
-                x: index === 0 ? '-100%' : '100%', //ternary operator index === 0 → this is a condition (a check). ? '-100%' → if the condition is true, use this value. : '100%' → if the condition is false, use this value instead
+                x: fromX,
                 opacity: 0,
                 duration: 1,
                 ease: 'power2.out',
                 scrollTrigger: {
-                    trigger: img, 
+                    trigger: img,
+                    start: 'top 90%',
+                    toggleActions: 'play none none none',
+                },
+            });
+        });
+
+        // Titles animation
+        titles.forEach((title) => {
+            gsap.from(title, {
+                x: fromX === '-100%' ? '-50%' : '50%', //If fromX is '-100%' (left column), use '-50%' for a smaller slide; otherwise (right column), use '50%'.
+                opacity: 0,
+                duration: 1,
+                ease: 'power2.out',
+                scrollTrigger: {
+                    trigger: title,
+                    start: 'top 90%',
+                    toggleActions: 'play none none none',
+                },
+            });
+        });
+
+        // Locations animation
+        locations.forEach((location) => {
+            gsap.from(location, {
+                x: fromX === '-100%' ? '-50%' : '50%',
+                opacity: 0,
+                duration: 1,
+                ease: 'power2.out',
+                scrollTrigger: {
+                    trigger: location,
                     start: 'top 90%',
                     toggleActions: 'play none none none',
                 },
@@ -32,6 +74,7 @@ function projectsImageAnimation() {
         });
     });
 }
+
 
 
 function initAnimations() {

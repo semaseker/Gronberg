@@ -7,6 +7,7 @@
 
 .about-hero-section {
     margin-top: 127px;
+    overflow: hidden;
 }
 
 .about-hero-wrapper {
@@ -34,7 +35,7 @@
 
 .about-artist-name h1 {
     color: var(--orange);
-    font-size: 200px;
+    font-size: 12.5rem;
     font-weight: 300;
     font-family: 'ClashDisplay-Light';
 

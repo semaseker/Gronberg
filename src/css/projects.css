@@ -40,9 +40,19 @@ body {
     width: 60%;
 }
 
-.hero-get-in-touch  {
+.hero-get-in-touch {
+    display: flex;
+    position: relative;
+    cursor: pointer;
+
     opacity: 0;
+    transition: transform 0.3s ease;
 }
+
+.hero-get-in-touch:hover {
+    transform: scale(1.2);
+}
+
 
 .hero-get-in-touch .cta {
     display: flex;
@@ -53,12 +63,6 @@ body {
     height: 200px;
     border-radius: 200px;
     background-color: var(--orange);
-}
-
-.hero-get-in-touch {
-    display: flex;
-    position: relative;
-    cursor: pointer;
 }
 
 .hero-get-in-touch .cta a {
@@ -81,6 +85,8 @@ body {
 
 /* Projects section */
 
+
+
 .view-cursor {
     display: none;
 }
@@ -94,6 +100,8 @@ body {
     display: grid;
     grid-template-columns: auto auto;
     gap: 50px;
+
+    overflow: hidden;
 }
 
 .project-title{

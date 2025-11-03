@@ -161,7 +161,7 @@ body {
 }
 
 .main-title {
-    font-size: 200px;
+    font-size:12.5rem;
     font-family: 'ClashDisplay-Light';
     font-weight: 400;
     color: var(--orange);
@@ -268,6 +268,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    
+    overflow: hidden;
 }
 
 .single-service {
@@ -317,6 +319,8 @@ body {
 
 .works-section {
     margin-top: 100px;
+    overflow: hidden;
+    height:2000px;
 }
 
 .works-images-wrapper {
@@ -341,7 +345,6 @@ body {
     top: 200px;
     left: 150px;
 } 
-
 
 .single-work-img .weekFashion {
     width: 400px;
@@ -571,6 +574,11 @@ body {
     border-radius: 100px;
 
     margin-top: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-work-with-me:hover{
+    transform: scale(1.05); 
 }
 
 .clients-right-side .single-feedback:last-child {
@@ -621,18 +629,27 @@ body {
     font-family: 'ClashDisplay-Regular';
 }
 
-.get-in-touch .cta {
-    width: 200px;
-    height: 200px;
+.footer .get-in-touch {
+    position: relative; /* .cta için referans */
+    width: 220px;
+    height: 220px;
+
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.footer .get-in-touch:hover{
+    transform: scale(1.2);
+}
+
+.footer .get-in-touch .cta {
+    position: absolute;
+    width: 100%;
+    height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
-    align-content: center;
-
+    border-radius: 50%;
     background-color: var(--orange);
-    border-radius: 100px;
-
-    position: absolute;
 }
 
 .get-in-touch .cta a {
@@ -640,20 +657,19 @@ body {
     text-transform: uppercase;
     text-align: center;
     font-size: 24px;
-
 }
 
 .footer .outer-circle {
     width: 220px;
     height: 220px;
-    display: flex;
     border: 2px solid var(--orange);
     border-radius: 200px;
-
-    position: relative;
-    left: 10px;
-    bottom: 10px;
+    
+    position: absolute;
+    left: 30px;
+    top: 10px;    
 }
+
 
 .footer .footer-columns {
     display: flex;
