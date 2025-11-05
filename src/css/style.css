@@ -315,7 +315,7 @@ body {
     padding-bottom: 15px;
 }
 
-/* Works section */
+/* Latest Works section */
 
 .works-section {
     margin-top: 100px;
@@ -485,7 +485,7 @@ body {
 .clients-section-wrapper {
     display: flex;
     justify-content: space-between;
-    overflow: hidden; /* animasyon taşmasını engeller */
+    overflow: hidden;
 }
 
 .clients-left-side h2 {
@@ -618,7 +618,7 @@ body {
 
 .get-in-touch-title .lets-work {
     text-transform: uppercase;
-    font-size: 100px;
+    font-size: 6.250rem;
     font-family: 'ClashDisplay-Extralight';
 }
 
@@ -630,7 +630,7 @@ body {
 }
 
 .footer .get-in-touch {
-    position: relative; /* .cta için referans */
+    position: relative; 
     width: 220px;
     height: 220px;
 
@@ -718,4 +718,241 @@ body {
 .footer-menu nav a:hover{
     color: var(--orange);
     transition:0.3; 
+}
+
+
+@media (max-width: 600px) {
+  /* Mobile */
+
+  /* Mouse circle  */
+#mouseCircle {
+    display: none;
+}
+
+/* Ham menu */
+
+.nav-link {
+    font-size: 4rem;
+    font-family: 'ClashDisplay-Extralight';
+    align-items: center;
+    display: flex;
+
+    & span {
+        color: var(--orange);
+        padding-right: 25px;
+        font-size: 30px;
+        font-family: 'ClashDisplay-Regular';
+    }
+}
+
+/* Hero section */
+
+
+.main-title {
+    font-size: 100px;
+}
+
+.hero-content-wrapper{
+    display: flex;
+    flex-direction: column;
+    background-color: #a3a3a3;
+}
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100%;
+    position: absolute;
+    bottom: -30%;
+}
+
+.jacob-box,.scroll-down{
+    display: none;
+}
+
+.subtitle-two{
+    position: static;
+    left: 0;
+}
+
+/* Services section  */
+
+.services-section {
+    width: 90%;
+    margin: 0 auto;
+    margin-top:300px;
+}
+
+.services-content-wrapper{
+    flex-direction: column;
+    width: 100%;
+}
+.services-left-side {
+    margin-bottom:5%;
+}
+
+/* Latest Works section */
+
+.works-section{
+    height: 100%;
+}
+.ticket-arrow {
+    display: none;
+}
+
+.title-wrap .title {
+    font-size: 4rem;
+}
+
+.works-images-wrapper {
+    flex-direction: column;
+    
+}
+
+.single-work-img-container{
+    overflow: visible;
+}
+
+.single-work-hero {
+    width: 400px;
+}
+
+
+.main-exhibitions-section .title-wrap,
+.works-content-wrapper .title-wrap {        
+    display: flex;
+    justify-content: center;
+}
+
+.single-work,
+.down-images .single-work:nth-child(2),
+.up-images .single-work:nth-child(2){
+    position: static;
+    right: 0;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.works-location {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 15px;
+}
+
+
+/* Exhibition section */
+
+.main-exhibitions-section {
+    margin-top: 5%;
+}
+
+.exhibition-wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.works-images-wrapper .single-work {
+    margin-bottom: 10%;
+}
+
+.main-info .exhibition-image-wrapper{
+    margin-right: 0;
+}
+.title-wrap {
+    margin-bottom:5%;
+}
+
+.title-wrap .title {
+    font-size: 4rem;   
+}
+
+.single-exhibition {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+
+.main-info {
+    flex-direction: column;
+    align-items: center;
+}
+
+.exhibition-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.location {
+    justify-content: center;
+}
+
+.exhibition-title,
+.exhibition-description {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.single-exhibition .buy-now {
+    border: 2px solid var(--orange);
+    border-radius: 50px;
+    width: 150px;
+    padding: 10px 20px;
+
+    justify-content: center;
+
+    margin-top: 10px;
+    margin-right: 0;
+}
+.date {
+    display: none;
+}
+/* Clients section */
+
+.clients-section{
+    display: none;
+}
+
+/* Footer */
+
+.lets-work-together {
+    flex-direction: column;
+}
+
+.get-in-touch-title{
+    width: 100%;
+}
+
+.get-in-touch-title .lets-work{
+    font-size: 5rem;
+}
+
+.footer .max-w-container-w-1400 {
+    margin-top: 5px;
+    padding-top: 5px;
+}
+
+.footer .footer-columns {
+   display: none;
+}
+
+.social-media {
+    margin-top: 10px;
+}
 }

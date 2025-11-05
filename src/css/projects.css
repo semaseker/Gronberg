@@ -16,6 +16,7 @@ body {
     max-width: 1400px;
     margin: 0 auto;
 }
+
 .projects-lets-work-together {
     display: flex;
     align-items: center;
@@ -24,13 +25,14 @@ body {
     margin-top: 0px;
     height: 90vh;
 }
+
 .hero-projects-title {
     opacity: 0;
-    transform: translateX(-500px); /* animasyon başındaki konum */
+    transform: translateX(-500px);
 }
 
-.hero-projects-title h2{
-    font-size: 250px;
+.hero-projects-title h2 {
+    font-size: 15.625rem;
     font-family: 'ClashDisplay-Extralight';
     color: var(--orange);
     text-transform: capitalize;
@@ -77,9 +79,9 @@ body {
     height: 220px;
     border: 2px solid var(--orange);
     border-radius: 200px;
-    
+
     position: absolute;
-    left: 10px;    
+    left: 10px;
 }
 
 
@@ -104,7 +106,7 @@ body {
     overflow: hidden;
 }
 
-.project-title{
+.project-title {
     margin-bottom: 10px;
 }
 
@@ -127,6 +129,7 @@ body {
 .first-column .single-project:nth-child(1) {
     margin-bottom: 432px;
 }
+
 .first-column .single-project:nth-child(2) {
     margin-bottom: 588px;
     position: relative;
@@ -138,18 +141,20 @@ body {
     position: relative;
     left: 100px;
 }
+
 .second-column .single-project:nth-child(2) {
     margin-bottom: 208px;
     position: relative;
     left: 100px;
 }
+
 .second-column .single-project:nth-child(3) {
-    margin-bottom: 232px;}
+    margin-bottom: 232px;
+}
 
 .second-column .single-project:nth-child(4) {
     margin-left: 143px;
 }
-
 
 
 /* Footer */
@@ -265,3 +270,101 @@ footer {
     margin-top: 50px;
 }
 
+@media (max-width: 600px) {
+    /* mobile */
+
+    /* Hero section */
+
+    .projects-lets-work-together {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-projects-title {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-projects-title h2 {
+        font-size: 8rem;
+        text-align: center;
+    }
+
+    .hero-projects-title p {
+        text-align: center;
+    }
+
+    /* Projects section */
+
+    .projects-section-wrapper {
+        top: 0;
+        position: static;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+    .single-project {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .projects-section-wrapper .first-column {
+        position: static;
+        top: 0;
+    }
+
+    .first-column .single-project:nth-child(1) {
+        margin-bottom: 50px;
+    }
+
+    .first-column .single-project:nth-child(2) {
+        margin-bottom: 50px;
+        position: static;
+        left: 0;
+    }
+
+    .second-column {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .second-column .single-project:nth-child(1) {
+        margin-bottom: 50px;
+        position: static;
+        left: 0px;
+    }
+
+    .second-column .single-project:nth-child(2) {
+        margin-bottom: 50px;
+        position: static;
+        left: 0px;
+
+    }
+
+    .second-column .single-project:nth-child(3) {
+        margin-bottom: 50px;
+
+        position: static;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .second-column .single-project:nth-child(4) {
+        margin-left: 0px;
+    }
+
+    .project-location {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
