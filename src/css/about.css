@@ -25,9 +25,9 @@
 }
 
 .about-artist-name p {
-    font-size: 60px;
+    font-size: 3.75rem;
     text-transform: uppercase;
-   
+
 
     position: relative;
     left: 70px;
@@ -50,6 +50,7 @@
 .about-content-section {
     display: flex;
 }
+
 .about-content-wrapper {
     max-width: 1147px;
     display: flex;
@@ -75,7 +76,8 @@
     margin-left: 104px;
 }
 
-.experiences, .recognations {
+.experiences,
+.recognations {
     display: flex;
     justify-content: space-between;
 }
@@ -104,4 +106,75 @@
 
 .recognations {
     margin-top: 128px;
+}
+
+@media (max-width: 600px) {
+    /* Mobile */
+
+    .about-hero-section {
+        margin-top: 50px;
+    }
+
+    .about-hero-wrapper {
+        flex-direction: column;
+    }
+
+    .about-image {
+        width: 90%;
+    }
+
+    .about-image img {
+        width: 100%;
+    }
+
+    .about-artist-name p {
+        font-size: 3rem;
+        left: 40px;
+        text-transform: capitalize;
+    }
+
+    .about-artist-name {
+        width: 90%;
+    }
+
+    .about-artist-name h1 {
+        left: 0;
+        font-size: 5rem;
+        text-align: left;
+    }
+
+    /* About content section */
+
+    .about-content-section {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .about-content-wrapper {
+        margin-top: 50px;
+    }
+
+    .about-content-wrapper .about {
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+
+    .about-content-wrapper .about p {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .experiences,
+    .recognations {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .recognations {
+        margin-top: 50px;
+    }
+
+    .details {
+        width: 100%;
+    }
 }

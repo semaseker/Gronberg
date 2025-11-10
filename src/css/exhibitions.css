@@ -29,7 +29,7 @@
 .exhibition-hero-content h1 {
     color: var(--orange);
     text-transform: capitalize;
-    font-size: 200px;
+    font-size: 12.5rem;
     font-family: 'ClashDisplay-Extralight';
 }
 
@@ -41,7 +41,8 @@
     margin-top: 93px;
 }
 
-.down-arrow,#dateCheck {
+.down-arrow,
+#dateCheck {
     opacity: 0;
 }
 
@@ -52,7 +53,7 @@
 }
 
 .exhibition-title-wrap {
-    font-size: 50px;
+    font-size: 3.125rem;
     text-transform: uppercase;
     font-family: 'ClashDisplay-Extralight';
 
@@ -74,4 +75,39 @@
 
 .single-exhibition .main-info .image {
     margin-right: 25px;
+}
+
+
+@media (max-width: 600px) {
+    /* Mobile */
+
+    /* Hero section */
+
+    .exhibition-hero-content h1 {
+        font-size: 6rem;
+    }
+
+    .slide-down {
+        position: relative;
+        left: 30px;
+
+        margin-top: 15px;
+    }
+
+    /* Exhibitions section */
+
+    .exhibitions-section {
+        margin-top: 50px;
+    }
+
+    .exhibition-title-wrap {
+        font-size: 2rem;
+        padding-top: 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .exhibition-title span {
+        padding-left: 10px;
+    }
 }
