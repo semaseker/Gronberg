@@ -32,7 +32,7 @@ body {
 }
 
 #mouseCircle.circle-text {
-    display: none; 
+    display: none;
 }
 
 #mouseCircle.hovered {
@@ -192,7 +192,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-  
+
     display: block;
 }
 
@@ -268,7 +268,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    
+
     overflow: hidden;
 }
 
@@ -344,7 +344,7 @@ body {
     position: relative;
     top: 200px;
     left: 150px;
-} 
+}
 
 .single-work-img .weekFashion {
     width: 400px;
@@ -485,7 +485,7 @@ body {
 .clients-section-wrapper {
     display: flex;
     justify-content: space-between;
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 
 .clients-left-side h2 {
@@ -578,7 +578,7 @@ body {
 }
 
 .cta-work-with-me:hover{
-    transform: scale(1.05); 
+    transform: scale(1.05);
 }
 
 .clients-right-side .single-feedback:last-child {
@@ -630,7 +630,7 @@ body {
 }
 
 .footer .get-in-touch {
-    position: relative; 
+    position: relative;
     width: 220px;
     height: 220px;
 
@@ -664,10 +664,10 @@ body {
     height: 220px;
     border: 2px solid var(--orange);
     border-radius: 200px;
-    
+
     position: absolute;
     left: 30px;
-    top: 10px;    
+    top: 10px;
 }
 
 
@@ -717,7 +717,7 @@ body {
 
 .footer-menu nav a:hover{
     color: var(--orange);
-    transition:0.3; 
+    transition:0.3;
 }
 
 
@@ -763,7 +763,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    
+
     width: 100%;
     position: absolute;
     bottom: -30%;
@@ -809,7 +809,7 @@ body {
 
 .works-images-wrapper {
     flex-direction: column;
-    
+
 }
 
 .single-work-img-container{
@@ -822,7 +822,7 @@ body {
 
 
 .main-exhibitions-section .title-wrap,
-.works-content-wrapper .title-wrap {        
+.works-content-wrapper .title-wrap {
     display: flex;
     justify-content: center;
 }
@@ -875,7 +875,7 @@ body {
 }
 
 .title-wrap .title {
-    font-size: 4rem;   
+    font-size: 4rem;
 }
 
 .single-exhibition {

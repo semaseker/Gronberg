@@ -126,10 +126,6 @@ body {
     top: 150px;
 }
 
-.first-column .single-project:nth-child(1) {
-    margin-bottom: 432px;
-}
-
 .first-column .single-project:nth-child(2) {
     margin-bottom: 588px;
     position: relative;
