@@ -220,18 +220,26 @@ function singleWorkImgAnimation() {
 // =========================
 
 function exhibitionAnimation() {
-    gsap.utils.toArray('.exhibition-image-wrapper').forEach((exhibitionWrapper) => {
-        const exhibitionImage = exhibitionWrapper.querySelectorAll('.exhibitionImage')
+  gsap.utils
+    .toArray(".exhibition-image-wrapper")
+    .forEach((exhibitionWrapper) => {
+      const exhibitionImage =
+        exhibitionWrapper.querySelectorAll(".exhibitionImage");
 
-        const tl = gsap.timeline({
-            scrollTrigger: {
-                trigger: exhibitionImage,
-                start: 'top 90%',
-            }
-        })
-        gsap.set(exhibitionImage, { opacity: 0 });
-        tl.to(exhibitionImage, { opacity: 1, duration: 0.8, ease: 'power1.out', delay: 0.5 })
-    })
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: exhibitionImage,
+          start: "top 90%",
+        },
+      });
+      gsap.set(exhibitionImage, { opacity: 0 });
+      tl.to(exhibitionImage, {
+        opacity: 1,
+        duration: 0.8,
+        ease: "power1.out",
+        delay: 0.5,
+      });
+    });
 }
 
 // =========================
